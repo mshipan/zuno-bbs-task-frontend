@@ -43,7 +43,6 @@ const GridSection = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
         <div className="w-full">
           <div className="grid grid-cols-1 md:grid-cols-2 md:grid-rows-6 gap-6">
-            {/* Main image */}
             <div className="relative h-64 sm:h-80 md:row-span-6 md:h-[40rem] rounded-xl overflow-hidden">
               <Image
                 src={g1}
@@ -54,7 +53,6 @@ const GridSection = () => {
               />
             </div>
 
-            {/* Text section */}
             <div className="bg-secondary w-full rounded-xl p-6 sm:p-10 md:row-span-4 flex flex-col gap-3 justify-center">
               <p className="text-xs sm:text-sm md:text-base font-medium text-primary/70 capitalize tracking-wide bg-muted w-fit text-center px-3 py-1 rounded-full">
                 Ready to automate?
@@ -64,7 +62,6 @@ const GridSection = () => {
               </h1>
             </div>
 
-            {/* Marquee images */}
             <div className="w-full rounded-xl h-32 sm:h-40 md:row-span-2">
               <Marquee
                 gradient={false}

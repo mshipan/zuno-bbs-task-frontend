@@ -12,16 +12,12 @@ const AnimationSectionFour = () => {
   return (
     <div
       className="relative h-screen w-full overflow-hidden bg-zinc-200 dark:bg-zinc-900 flex items-center justify-center"
-      style={{ overflowX: "hidden" }} // extra safety
+      style={{ overflowX: "hidden" }}
     >
-      {/* Center background image */}
       <div className="relative w-[60vw] h-[60vh] rounded-2xl overflow-hidden shadow-lg z-10">
         <Image src={t5} alt="Center" fill className="object-cover" priority />
       </div>
 
-      {/* Surrounding images (responsive vw/% positions to avoid overflow) */}
-
-      {/* Top Left */}
       <div
         className="absolute rounded-xl overflow-hidden z-0"
         style={{
@@ -34,7 +30,6 @@ const AnimationSectionFour = () => {
         <Image src={t1} alt="t1" fill className="object-cover" />
       </div>
 
-      {/* Top Right */}
       <div
         className="absolute rounded-xl overflow-hidden z-0"
         style={{
@@ -47,7 +42,6 @@ const AnimationSectionFour = () => {
         <Image src={t2} alt="t2" fill className="object-cover" />
       </div>
 
-      {/* Bottom Left */}
       <div
         className="absolute rounded-xl overflow-hidden z-0"
         style={{
@@ -60,7 +54,6 @@ const AnimationSectionFour = () => {
         <Image src={t3} alt="t3" fill className="object-cover" />
       </div>
 
-      {/* Bottom Right */}
       <div
         className="absolute rounded-xl overflow-hidden z-0"
         style={{
@@ -73,7 +66,6 @@ const AnimationSectionFour = () => {
         <Image src={t4} alt="t4" fill className="object-cover" />
       </div>
 
-      {/* Mid Top */}
       <div
         className="absolute rounded-xl overflow-hidden z-0 left-1/2 -translate-x-1/2"
         style={{
@@ -85,7 +77,6 @@ const AnimationSectionFour = () => {
         <Image src={t6} alt="t6" fill className="object-cover" />
       </div>
 
-      {/* Mid Bottom */}
       <div
         className="absolute rounded-xl overflow-hidden z-0 left-1/2 -translate-x-1/2"
         style={{
@@ -97,7 +88,6 @@ const AnimationSectionFour = () => {
         <Image src={t7} alt="t7" fill className="object-cover" />
       </div>
 
-      {/* Mid Left */}
       <div
         className="absolute rounded-xl overflow-hidden z-0"
         style={{
@@ -111,7 +101,6 @@ const AnimationSectionFour = () => {
         <Image src={t8} alt="t8" fill className="object-cover" />
       </div>
 
-      {/* Mid Right */}
       <div
         className="absolute rounded-xl overflow-hidden z-0"
         style={{

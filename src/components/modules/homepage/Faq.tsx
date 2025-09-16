@@ -49,7 +49,6 @@ const Faq = () => {
   return (
     <div className="bg-zinc-200 dark:bg-zinc-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 py-12 sm:py-16 md:py-20">
-        {/* Section Header */}
         <div className="flex flex-col items-center gap-3 text-center">
           <p className="text-xs sm:text-sm md:text-base font-medium text-primary/70 capitalize tracking-wide bg-muted w-fit text-center px-3 sm:px-4 py-1 rounded-full">
             Questions?
@@ -59,7 +58,6 @@ const Faq = () => {
           </h1>
         </div>
 
-        {/* Accordion */}
         <div className="mt-6 sm:mt-10">
           <Accordion
             type="single"

@@ -5,14 +5,11 @@ import React from "react";
 const MobileFooter = () => {
   return (
     <footer className="bg-[#1f3634] text-white w-full px-6 py-8">
-      {/* Logo */}
       <div className="mb-6">
         <p className="text-lg font-bold">zuno</p>
       </div>
 
-      {/* Sections */}
       <div className="flex flex-col gap-6">
-        {/* Explore */}
         <div>
           <h4 className="font-semibold mb-2 text-[#98a581]">Explore</h4>
           <ul className="space-y-1 text-sm">
@@ -21,7 +18,6 @@ const MobileFooter = () => {
           </ul>
         </div>
 
-        {/* Company */}
         <div>
           <h4 className="font-semibold mb-2 text-[#98a581]">Company</h4>
           <ul className="space-y-1 text-sm">
@@ -32,7 +28,6 @@ const MobileFooter = () => {
           </ul>
         </div>
 
-        {/* Follow Us */}
         <div>
           <h4 className="font-semibold mb-2 text-[#98a581]">Follow us</h4>
           <ul className="space-y-1 text-sm">
@@ -42,7 +37,6 @@ const MobileFooter = () => {
           </ul>
         </div>
 
-        {/* Newsletter */}
         <div>
           <h4 className="font-semibold mb-2 text-[#98a581]">Newsletter</h4>
           <div className="flex gap-2">
@@ -62,7 +56,6 @@ const MobileFooter = () => {
         </div>
       </div>
 
-      {/* Bottom Line */}
       <div className="text-[10px] text-gray-400 mt-8 border-t border-gray-600 pt-4">
         Nullam quis risus eget urna mollis ornare vel eu leo. Integer posuere
         erat a ante venenatis dapibus posuere velit aliquet. Duis mollis, est

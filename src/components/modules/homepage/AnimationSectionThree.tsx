@@ -13,20 +13,16 @@ const AnimationSectionThree = () => {
     offset: ["start start", "end start"],
   });
 
-  // Width animates (left-right expansion)
   const width = useTransform(scrollYProgress, [0, 0.7], ["40%", "100%"]);
 
-  // Fixed height (not animated)
   const fixedHeight = "80%";
 
-  // Border radius transitions
   const borderRadius = useTransform(
     scrollYProgress,
     [0.5, 0.8],
     ["40px", "0px"]
   );
 
-  // Text appears gradually
   const textOpacity = useTransform(scrollYProgress, [0.5, 0.7], [0, 1]);
   const textY = useTransform(scrollYProgress, [0.6, 0.6], [30, 0]);
   const imageOpacity = useTransform(scrollYProgress, [0.7, 0.9], [1, 0.2]);
@@ -36,9 +32,7 @@ const AnimationSectionThree = () => {
       ref={ref}
       className="h-[300vh] relative px-6 md:px-20 bg-zinc-200 dark:bg-zinc-900"
     >
-      {/* Sticky full screen container */}
       <div className="sticky top-0 h-screen w-full overflow-hidden">
-        {/* Background image with opacity transition */}
         <motion.div
           style={{ opacity: imageOpacity }}
           className="absolute inset-0 z-0"
@@ -52,7 +46,6 @@ const AnimationSectionThree = () => {
           />
         </motion.div>
 
-        {/* Expanding shape */}
         <motion.div
           style={{
             width,
@@ -61,7 +54,6 @@ const AnimationSectionThree = () => {
           }}
           className="absolute top-1/2 left-1/2 z-10 -translate-x-1/2 -translate-y-1/2 border border-white shadow-xl overflow-hidden transition-all ease-in-out duration-300"
         >
-          {/* Text block inside */}
           <motion.div
             style={{ opacity: textOpacity, y: textY }}
             transition={{ duration: 0.4, ease: "easeInOut" }}
